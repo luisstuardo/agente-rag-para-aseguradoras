@@ -1,0 +1,8 @@
+docling==2.131.0
+docling-core==2.99.0
+lancedb==0.39.0
+openai==3.20.0
+pydantic==2.13.5
+python-dotenv==1.2.3
+streamlit==1.64.0
+tiktoken==0.14.0
